@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-blue: #2F5BD3;
+  --color-support-blue: #E9F0FF;
+  --color-medical-orange: #F15A24;
+  --color-medical-orange-hover: #D94D1A;
+  --color-clean-bg: #FAFAFA;
+  --color-text-main: #1A1A1A;
+  --color-text-secondary: #5A5A5A;
+}
+
+@layer base {
+  body {
+    @apply bg-clean-bg text-text-main font-sans antialiased;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
